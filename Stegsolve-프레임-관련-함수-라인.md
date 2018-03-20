@@ -1,6 +1,11 @@
 # Stegsolve
 `Stegsolve`에서 프레임 전환과 관련된 함수의 위치를 임시 방편으로 정리해놓았습니다.
 ***
+### Combiner.class
+- 60 line (initComponents)
+	- 98 line (backwardButtonActionPerformed)
+	- 105 line (forwardButtonActionPerformed)
+	
 ### FrameBrowser.class
 - 44 line (backButtonPress)
 - 49 line (forwardButtonPress)
