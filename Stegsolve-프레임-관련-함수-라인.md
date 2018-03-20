@@ -26,3 +26,23 @@
 	- 299 line (back)
 	- 308 line (forward)
 	- 317 line (getText)
+
+***
+## Frame Number
+
+`fnum`(프레임 넘버)의 값에 적용되는 이미지 정보입니다.
+
+* 0 - 원본 이미지
+* 1 - 색 반전
+* 2 ~ 9 - alpha planes
+* 10 ~ 17 - Red planes
+* 18 ~ 25 - Green planes
+* 26 ~ 33 - Blue planes
+* 34 Full alpha
+* 35 Full red
+* 36 Full green
+* 37 Full blue
+* 38 랜덤 1
+* 39 랜덤 2
+* 40 랜덤 3
+* 41 gray bits
