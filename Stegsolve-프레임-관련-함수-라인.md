@@ -17,7 +17,7 @@
 - 199 line (forwardButtonActionPerformed)
 
 ### Transform.class
-- 15 line Transform
+- 15 line (Transform)
 	- 27 line (transfrombit)
 	- 44 line (transmask)
 	- 62 line (inversion)
