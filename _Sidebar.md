@@ -1,1 +1,5 @@
-adf
+- stegsolve 코드분석
+	- [calcTrans](https://github.com/Team-Lapio/kiwi-steg/wiki/calcTrans)
+	- [combine](https://github.com/Team-Lapio/kiwi-steg/wiki/RGB-Combine)
+	- [Frame Transition](https://github.com/Team-Lapio/kiwi-steg/wiki/Stegsolve-Frame)
+	- [Image Operation](https://github.com/Team-Lapio/kiwi-steg/wiki/Transform-Operation)
