@@ -1,3 +1,5 @@
+## CombineTransform.class (113 line)
+
 ```java
 private int comb(int c1, int c2) {
         int r;
@@ -79,6 +81,7 @@ private int comb(int c1, int c2) {
 
 ***
 
+## getText (190 line)
 ```java
 public String getText() {
         switch(this.transNum) {
