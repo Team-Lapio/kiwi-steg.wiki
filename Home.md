@@ -4,3 +4,4 @@ kiwisteg 만들면서 얻은 지식과 조사하면서 문서화한 위키이다
 
 ## 참고링크
 - [파이썬 이미지 처리 모듈 Pillow, the friendly PIL fork by Alex Clark and Contributors](https://pillow.readthedocs.io/en/latest/index.html)
+- [web color code](https://en.wikipedia.org/wiki/Web_colors)
