@@ -21,10 +21,7 @@ private void inversion() {
 완전 보색처럼 됨
 #DD0000 (빨강) => #22FFFF (하늘)
 
-#### Reference
-- [getRGB(), setRGB() Documentation, ORACLE](https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferedImage.html#getRGB(int,%20int))
-
-## Transfrombit() 좀 철자가 이상하다 느껴지지만 패스
+## Transfrombit
 Transform.java:19
 ```java
 private void transfrombit(final int d) {
@@ -33,7 +30,7 @@ private void transfrombit(final int d) {
 		for (int j = 0; j < this.originalImage.getHeight(); ++j) {
 			int col = 0;
 			final int fcol = this.originalImage.getRGB(i, j);
-			if ((fcol >>> d & 0x1) > 0) {
+			if ((fcol >>> d & 0x1) > 0) {            # >>> = unsigned right bit-shift operator
 				col = 16777215;
 			}
 			this.transform.setRGB(i, j, col);
@@ -41,4 +38,11 @@ private void transfrombit(final int d) {
 	}
 }
 ```
-1.
+1. (i,j) = (s_width, s_height)
+2. fcol = getRGB(i,j)
+3. (fcol >>> d & 0x1)
+	1. X > 0 이면 col = 16777215 = #FFFFFF (하얀색) 
+	2. X <= 0 이면 그대로 col = 0 (검정색)
+
+함수의 입력값 d에 따라 검사할 수 있는 비트를 세팅할수 있다.
+e.g. d가 31이면 #1532A2에서 최상위 비트를 구분할 수 있다.
