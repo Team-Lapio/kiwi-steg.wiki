@@ -5,7 +5,15 @@
 - 60 line (initComponents)
 	- 98 line (backwardButtonActionPerformed)
 	- 105 line (forwardButtonActionPerformed)
-	
+
+### CombineTransform.class
+- 24 line (calcInterlace)
+- 59 line (calcTrans)
+- 95 line (back)
+- 104 line (forward)
+- **113 line (comb)**
+- 190 line (getText)
+
 ### FrameBrowser.class
 - 44 line (backButtonPress)
 - 49 line (forwardButtonPress)
