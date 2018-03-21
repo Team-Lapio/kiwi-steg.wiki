@@ -76,6 +76,7 @@ Mask 값에는 -16777216 (0xFF000000), 16711680 (0x00FF0000), 65280 (0x0000FF00)
 결국엔 Mask에 따라서 Alpha 레어어, RGB 각각의 레이어를 표시하게 된다.
 
 ## Graybits
+Transform.java:60
 ```java
 private void graybits() {
 	this.transform = new BufferedImage(this.originalImage.getWidth(), this.originalImage.getHeight(), 1);
