@@ -65,10 +65,14 @@ private void transmask(final int mask) {
 	}
 }
 ```
+Mask 값에는 -16777216 (0xFF000000), 16711680 (0x00FF0000), 65280 (0x0000FF00), 255 (0x000000FF)가 있다.
+
 1. (i,j) = (s_width, s_height)
 2. fcol = getRGB(i,j)
 3. col = fcol & mask
+4. col이 0xFFFFFF를 넘거나, 0x0 이하라면 signed bit shift를 한다.
 
+결국엔 Mask에 따라서 Alpha 레어어, RGB 각각의 레이어를 표시하게 된다.
 
 ## Graybits
 ```java
