@@ -97,7 +97,7 @@ private void graybits() {
 
 ## RandomMap
 
-이미지의 ColorModel에 따라서 사용하는 Randommap 함수가 달라진다.
+이미지의 [ColorModel](https://github.com/Team-Lapio/kiwi-steg/wiki/%EC%9A%A9%EC%96%B4#colormodel)에 따라서 사용하는 Randommap 함수가 달라진다.
 1. ComponentColorModel, PackedColorModel => random_colormap()
 2. IndexColorModel => random_indexmap()
 
