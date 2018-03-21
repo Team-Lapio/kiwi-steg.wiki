@@ -132,6 +132,11 @@ private void random_colormap() {
     }
 }
 ```
+
+Alpha값은 그대로 있음
+
+RGB값은....???? 그냥 존나게 섞어버리네? 와우
+
 ### random_indexmap
 Transform.java:102
 ```java
@@ -161,3 +166,4 @@ private void random_indexmap() {
     (this.transform = new BufferedImage(this.originalImage.getWidth(), this.originalImage.getHeight(), 13, new IndexColorModel(bits, size, r, g, b))).setData(this.originalImage.getRaster());
 }
 ```
+그냥 RGB값을 랜덤으로 세팅함ㅇㅇ
