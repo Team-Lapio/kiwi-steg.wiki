@@ -44,8 +44,9 @@ private void transfrombit(final int d) {
 	1. X > 0 이면 col = 16777215 = #FFFFFF (하얀색) 
 	2. X <= 0 이면 그대로 col = 0 (검정색)
 
-함수의 입력값 d에 따라 검사할 수 있는 비트를 세팅할수 있다.
-e.g. d가 31이면 #1532A2에서 최상위 비트를 구분할 수 있다.
+함수 입력값 d는 ARGB값에서 검사할 비트를 명시한다. 31이면 Alpha 최상위 비트, 25면 Red 최상위 비트 이런 식으로...
+
+해당 비트가 1이면 하얀색, 0이면 검정색으로 색칠한다. ARGB 각 레이어가 어떻게 생겼는지 파악할 수 있다.
 
 ## Transmask
 ```java
@@ -64,6 +65,10 @@ private void transmask(final int mask) {
 	}
 }
 ```
+1. (i,j) = (s_width, s_height)
+2. fcol = getRGB(i,j)
+3. col = fcol & mask
+
 
 ## Graybits
 ```java
@@ -84,4 +89,8 @@ private void graybits() {
 1. (i,j) = (s_width, s_height)
 2. fcol = getRGB(i,j)
 3. (fcol & 0xFF) == (fcol & 0xFF00) >> 8 && (fcol & 0xFF) == (fcol & 0xFF0000) >> 16
+    1. Green값과 Blue 값이 같고, Red값과 Green 값이 같은지 비교
+    2. 같으면 col = 16777215 (하양)
+    3. 다르면 그대로 col = 0 (검정)
 
+결국엔 Red, Green, Blue 값이 모두 같을 때만 하얗게 색칠한다고 생각하면 된다.
