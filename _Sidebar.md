@@ -4,3 +4,4 @@
 	- [Frame Transition](https://github.com/Team-Lapio/kiwi-steg/wiki/Stegsolve-Frame)
 	- [Image Operation](https://github.com/Team-Lapio/kiwi-steg/wiki/Transform-Operation)
 - kiwisteg 명세
+- [용어정리](https://github.com/Team-Lapio/kiwi-steg/wiki/%EC%9A%A9%EC%96%B4)
