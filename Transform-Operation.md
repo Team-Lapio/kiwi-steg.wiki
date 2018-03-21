@@ -49,6 +49,7 @@ private void transfrombit(final int d) {
 해당 비트가 1이면 하얀색, 0이면 검정색으로 색칠한다. ARGB 각 레이어가 어떻게 생겼는지 파악할 수 있다.
 
 ## Transmask
+Transform.java:33
 ```java
 private void transmask(final int mask) {
 	this.transform = new BufferedImage(this.originalImage.getWidth(), this.originalImage.getHeight(), 1);
