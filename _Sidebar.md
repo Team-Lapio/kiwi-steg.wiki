@@ -1,9 +1,9 @@
-stegsolve 코드분석
+코드분석 : "Stegsolve"
 * [calcTrans](https://github.com/Team-Lapio/kiwi-steg/wiki/calcTrans)
 * [combine](https://github.com/Team-Lapio/kiwi-steg/wiki/RGB-Combine)
 * [Frame Transition](https://github.com/Team-Lapio/kiwi-steg/wiki/Stegsolve-Frame)
 * [Transform](https://github.com/Team-Lapio/kiwi-steg/wiki/Transform-Operation)
 
-kiwisteg 명세
+Kiwisteg 명세
 
-[용어정리](https://github.com/Team-Lapio/kiwi-steg/wiki/%EC%9A%A9%EC%96%B4)
+[용어 정리](https://github.com/Team-Lapio/kiwi-steg/wiki/%EC%9A%A9%EC%96%B4)
