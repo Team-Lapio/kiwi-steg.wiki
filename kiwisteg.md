@@ -2,7 +2,7 @@
 
 ## 기본 UI
 
-![하경이의디자인](https://github.com/Team-Lapio/kiwi-steg/blob/master/UI_v0.png?raw=true)
+![하경이의디자인](https://github.com/Team-Lapio/kiwi-steg/raw/master/UI_v0.png)
 
 - 분석할 파일을 OpenFileDialog에서 선택한다.
 - 선택한 파일을 화면에 띄운다.
