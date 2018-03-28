@@ -4,7 +4,7 @@ kiwisteg 만들면서 얻은 지식과 조사하면서 문서화한 위키이다
 
 ## 참고
 
-충격적이게도 Pillow에서 PNG를 처리할때 Alpha 값은 튜플의 맨 뒤에 위치하는 것으로 [밝혀졌다](https://stackoverflow.com/questions/1962795/how-to-get-alpha-value-of-a-png-image-with-pil?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa)... 
+충격적이게도 Pillow에서 PNG를 처리할때 Alpha 값은 튜플의 맨 뒤에 위치하는 것으로 [밝혀졌습니다](https://stackoverflow.com/questions/1962795/how-to-get-alpha-value-of-a-png-image-with-pil?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa)... 
 
 잘못된 위키 정보에 피해를 입으신 피해자 분들께 사죄의 말씀을 남깁니다. 
 
